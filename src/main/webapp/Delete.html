@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Delete Employee</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#FFF8F0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    width:400px;
+    background:#FFFFFF;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+h2{
+    text-align:center;
+    color:#E67E22;
+    margin-bottom:20px;
+}
+
+table{
+    width:100%;
+}
+
+td{
+    padding:10px;
+}
+
+label{
+    font-weight:bold;
+    color:#444;
+}
+
+input[type="number"]{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:15px;
+}
+
+input[type="number"]:focus{
+    outline:none;
+    border-color:#F8C471;
+    box-shadow:0 0 5px rgba(248,196,113,.5);
+}
+
+input[type="submit"]{
+    width:100%;
+    padding:12px;
+    background:#F8C471;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+input[type="submit"]:hover{
+    background:#F39C12;
+}
+
+.back{
+    display:block;
+    text-align:center;
+    margin-top:20px;
+    text-decoration:none;
+    color:#E67E22;
+    font-weight:bold;
+}
+
+.back:hover{
+    color:#CA6F1E;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h2>Delete Employee</h2>
+
+<form action="DeleteEmployee" method="post">
+
+<table>
+
+<tr>
+<td><label>Employee ID</label></td>
+<td><input type="number" name="userid" required></td>
+</tr>
+
+<tr>
+<td colspan="2">
+<input type="submit" value="Delete Employee">
+</td>
+</tr>
+
+</table>
+
+</form>
+
+<a href="index.html" class="back">← Back to Home</a>
+
+</div>
+
+</body>
+</html>
